@@ -26,7 +26,7 @@
       complexidade: "Básico",
       complexidadeKey: "basico",
       verbos: [
-        "Identificar", "Reconhecer", "Listar", "Definir", "Recordar",
+        "Conhecer", "Identificar", "Reconhecer", "Listar", "Definir", "Recordar",
         "Nomear", "Localizar", "Apontar", "Enumerar", "Reproduzir"
       ]
     },
